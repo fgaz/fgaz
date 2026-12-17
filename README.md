@@ -9,6 +9,8 @@
 >
 > ...and more of my contributions may be indexed at [OpenHub](https://www.openhub.net/accounts/fgaz).
 
+### AI policy
+
 > [!WARNING]
 > All my projects are under a strict no-AI policy.
 >
